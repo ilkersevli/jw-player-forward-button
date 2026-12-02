@@ -2,6 +2,9 @@
 
 A lightweight Tampermonkey user script that clones the JW Player rewind control, mirrors its icon horizontally (`scaleX(-1)`), and inserts a **+10 seconds** forward button right beside it.
 
+
+<img width="1428" height="100" alt="image" src="https://github.com/user-attachments/assets/b37913aa-b81d-4dda-9b2e-445243aee93c" />
+
 ## How It Works
 
 - **XPath Fallback Lookup:** Checks multiple predefined DOM paths (`REWIND_XPATHS`) to locate the existing rewind button across different player layouts.
